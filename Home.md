@@ -1,18 +1,26 @@
 ## 進捗状況の報告方法について
-- 課題ごとにissueを作成しておきますので、進捗状況、理解したことをコメントに記載してください。
+- 課題ごとにissueを作成しておきますので、理解したこと、進捗状況をコメントに記載してください。
 - 不明点、疑問点があればissueに追記しておいてください。
 
 ## 課題一覧
 1. Webアプリについて
-   - web サーバーとアプリケーションサーバー、DB サーバー
+   - Webサーバーとアプリケーションサーバー、DBサーバー
    - アプリケーションサーバーの種類
-   - 静的コンテンツのみの場合との違い
+   - アプリケーションサーバーを立てる場合と静的コンテンツのみの場合との違い
    - ネイティブアプリケーションとの違い
+   - RestAPIとは？
+1. javascript/typescript/(jQuery)
+   - javascriptの基本的な文法
+   - typescriptとの違い
+   - jQueryとは？jQueryの使い方
+1. html/css
+   - html5でできること
+   - seo
+   - cssの書き方
+   - sass/less
+1. git
+   - gitの使い方
 1. フロントエンドフレームワークについて
    - angular/react/vuejs
-   - spaとは？メリット、デメリット
+   - spaとは？
    - boilerplateを試す
-1. javascript/typescript/(jQuery)
-1. html/css
-1. RestAPI
-1. gitの使い方
