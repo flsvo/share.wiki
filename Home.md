@@ -4,8 +4,14 @@
 
 ## 課題一覧
 1. Webアプリについて
+   - web サーバーとアプリケーションサーバー、DB サーバー
+   - アプリケーションサーバーの種類
+   - 静的コンテンツのみの場合との違い
+   - ネイティブアプリケーションとの違い
 1. フロントエンドフレームワークについて
    - angular/react/vuejs
+   - spaとは？メリット、デメリット
+   - boilerplateを試す
 1. javascript/typescript/(jQuery)
 1. html/css
 1. RestAPI
